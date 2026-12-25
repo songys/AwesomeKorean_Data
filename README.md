@@ -181,6 +181,7 @@
 |[FunctionChat-Bench](https://github.com/kakao/FunctionChat-Bench)|Function calling benchmark|Industry|int'l|all|rd|0|-|
 |[KCL](https://github.com/lbox-kr/kcl)|Legal reasoning|Academia|int'l|academic|rd|1|283 MCQA, 169 essay questions|
 |[KorMedLawQA](https://huggingface.co/datasets/snuh/KorMedLawQA)|Medical law QA|Academia|int'l|academic|rd|0|-|
+|[AI K-Stock Data](https://aikstockdata.com)|Korean equities closes, DART disclosure timestamps, quarterly earnings (API/CSV/MCP)|Industry|int'l|all|unk|0|-|
 
 ## 기타 주요 데이터
 
